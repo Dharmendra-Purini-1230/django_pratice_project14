@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <table border="2px">
+            <tr>
+                <th>empno</th>
+                <th>ename</th>
+                <th>job</th>
+                <th>mgr</th>
+                <th>hiredate</th>
+                <th>sal</th>
+                <th>comm</th>
+                <th>deptno</th>
+                <th>dname</th>
+                <th>loc</th>
+                <th>deptno</th>
+            </tr>
+            {% for empdepto in qslemp %}
+            <tr>
+                <td>{{ empdepto.empno }}</td>
+                <td>{{ empdepto.ename }}</td>
+                <td>{{ empdepto.job }}</td>
+                <td>{{ empdepto.mgr }}</td>
+                <td>{{ empdepto.hiredate }}</td>
+                <td>{{ empdepto.sal }}</td>
+                <td>{{ empdepto.comm }}</td>
+                <td>{{ empdepto.deptno }}</td>
+                <td>{{ empdepto.deptno.dname }}</td>
+                <td>{{ empdepto.deptno.loc }}</td>
+                <td>{{ empdepto.deptno.deptno }}</td>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+    </center>
+</body>
+</html>

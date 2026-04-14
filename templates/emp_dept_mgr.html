@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  
+    <center>
+         <h1 style="color: goldenrod;">joining of 3 tables</h1>
+        <table border="3px">
+            <tr>
+                <th>empno</th>
+                <th>ename</th>
+                <th>sal</th>
+                <th>mgr no</th>
+                <th>mgr name</th>
+                <th>dname</th>
+                <th>loc</th>
+                
+            </tr>
+            {% for emp in qslemp %}
+            <tr>
+                <td>{{emp.empno}}</td>
+                <td>{{emp.ename}}</td>
+                <td>{{emp.sal}}</td>
+                <td>{{emp.mgr}}</td>
+                <td>{{emp.mgr.ename}}</td>
+                <td>{{emp.deptno.dname}}</td>
+                <td>{{emp.deptno.loc}}</td>
+                
+            </tr>
+            {% endfor %}
+        </table>
+    </center>
+</body>
+</html>

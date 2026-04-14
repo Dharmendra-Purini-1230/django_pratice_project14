@@ -19,5 +19,10 @@ from django.urls import path
 from app.views import *
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('insert_emp/',insert_emp,name='insert_emp')
+    path('insert_emp/',insert_emp,name='insert_emp'),
+    path('empdeptjoin/',empdeptjoin,name = 'empdeptjoin'),
+    path('empself/',empself,name = 'empself'),
+    path('emp_dept_mgr/',emp_dept_mgr,name = 'emp_dept_mgr'),
+    path('depttoemp/',depttoemp,name = 'depttoemp'),
+    path('emp_f_clause/',emp_f_clause,name='emp_f_clause'),
 ]
